@@ -1,0 +1,46 @@
+baseURL = 'https://yusufsoybas.github.io/'
+languageCode = 'tr-tr'
+title = 'Yusuf Barış Soybaş'
+theme = 'PaperMod'
+
+[params]
+  defaultTheme = "auto"
+  ShowReadingTime = true
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = true
+
+[params.profileMode]
+  enabled = true
+  title = "Merhaba, ben Yusuf"
+  subtitle = "BI, EPM, veri bilimi ve yapay zeka notlarım; projelerim ve yaşam arşivim."
+  [[params.profileMode.buttons]]
+    name = "Yazılar"
+    url = "/posts"
+  [[params.profileMode.buttons]]
+    name = "Projeler"
+    url = "/projects"
+
+[[params.socialIcons]]
+  name = "github"
+  url = "https://github.com/yusufsoybas"
+[[params.socialIcons]]
+  name = "linkedin"
+  url = "https://linkedin.com/in/yusuf-baris-soybas/"
+
+
+[[menu.main]]
+  identifier = "posts"
+  name = "Yazılar"
+  url = "/posts/"
+  weight = 10
+[[menu.main]]
+  identifier = "projects"
+  name = "Projeler"
+  url = "/projects/"
+  weight = 20
+[[menu.main]]
+  identifier = "about"
+  name = "Hakkımda"
+  url = "/about/"
+  weight = 30
